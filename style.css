@@ -423,7 +423,61 @@ textarea {
 .projets-grid {
     grid-template-columns: repeat(3, 1fr);
 }
-
+.secondary-projects {
+    margin-top: 4rem;
+}
+.secondary-projects-title {
+    margin: 0 0 0.5rem;
+    color: var(--muted);
+    font-family: "russo", sans-serif;
+    font-size: clamp(1.35rem, 2.5vw, 2rem);
+    font-weight: 400;
+    text-align: center;
+}
+.secondary-projects-intro {
+    margin: 0 0 1.5rem;
+    color: var(--dim);
+    text-align: center;
+}
+.secondary-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+.secondary-project-card {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.8rem;
+    background: rgba(23, 42, 64, 0.42);
+}
+.secondary-project-card h3 {
+    margin: 0 0 0.5rem;
+    color: var(--cyan);
+    font-size: 0.95rem;
+    line-height: 1.35;
+}
+.secondary-project-card p {
+    margin: 0;
+    color: var(--dim);
+    font-size: 0.85rem;
+}
+.secondary-project-card {
+    display: flex;
+    flex-direction: column;
+}
+.secondary-project-stack {
+    margin: 0.9rem 0 0.75rem;
+}
+.github-project-link {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 0.45rem;
+    font-size: 0.86rem;
+}
+.secondary-project-card .github-project-link {
+    margin-top: auto;
+}
 .projet-card,
 .stat-card,
 .detail-card,
@@ -839,19 +893,14 @@ textarea {
     color: var(--muted);
     line-height: 1.8;
 }
-.image-placeholder {
-    display: grid;
+.project-image {
+    display: block;
+    width: 100%;
     min-height: 16rem;
-    place-items: center;
-    border: 1px dashed rgba(97, 232, 208, 0.42);
+    max-height: 25rem;
+    border: 1px solid var(--line);
     border-radius: 1rem;
-    color: var(--muted);
-    background: linear-gradient(
-        135deg,
-        rgba(97, 232, 208, 0.08),
-        rgba(255, 139, 114, 0.08)
-    );
-    text-align: center;
+    object-fit: cover;
 }
 .project-features > h2 {
     margin-bottom: 2rem;
@@ -897,6 +946,9 @@ textarea {
     .competences-grid,
     .features-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+    .secondary-projects-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
     .card-web {
         grid-column: span 2;
@@ -952,6 +1004,9 @@ textarea {
     .contact-grid,
     .features-grid {
         grid-template-columns: 1fr;
+    }
+    .secondary-projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .card-web {
         grid-column: span 1;
@@ -1086,6 +1141,7 @@ body.light-theme {
 }
 
 .light-theme .projet-card,
+.light-theme .secondary-project-card,
 .light-theme .stat-card,
 .light-theme .detail-card,
 .light-theme .comp-card,
@@ -1094,10 +1150,11 @@ body.light-theme {
 .light-theme .contact-form {
     background: linear-gradient(
         145deg,
-        rgba(255, 255, 255, 0.86),
-        rgba(226, 237, 244, 0.8)
+        rgba(255, 255, 255, 0.96),
+        rgba(218, 237, 239, 0.94)
     );
-    box-shadow: 0 1.5rem 4rem rgba(42, 69, 92, 0.1);
+    border-color: rgba(8, 127, 131, 0.2);
+    box-shadow: 0 1rem 2.5rem rgba(42, 69, 92, 0.14);
 }
 
 .light-theme .contact-form input,

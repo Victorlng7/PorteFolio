@@ -14,10 +14,19 @@ const translations = {
     "sections.contact": "Get in touch",
     "projects.secondaryTitle": "Other projects",
     "projects.secondaryIntro": "A few additional projects, briefly presented.",
-    "projects.secondary1": "Additional project 1",
-    "projects.secondary2": "Additional project 2",
-    "projects.secondary3": "Additional project 3",
-    "projects.secondary4": "Additional project 4",
+    "projects.pong": "Pong",
+    "projects.pongDescription":
+        "A TypeScript and Vite remake of the classic Pong game.",
+    "projects.blockBreaker": "BlockBreaker",
+    "projects.blockBreakerDescription":
+        "A BlockBreaker game created in C++ with the SFML library.",
+    "projects.weatherApi": "Weather API",
+    "projects.weatherApiDescription":
+        "A website that displays the weather for a selected area, built with HTML, CSS and Vue.js.",
+    "projects.publicApi": "Public API",
+    "projects.portfolio": "My portfolio",
+    "projects.portfolioDescription":
+        "A website showcasing my projects and skills as I look for an internship or job.",
     "projects.secondary5": "Additional project 5",
     "projects.secondaryDescription": "Details coming soon.",
     "projects.github": "View source on GitHub ↗",

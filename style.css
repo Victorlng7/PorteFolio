@@ -441,7 +441,8 @@ textarea {
 }
 .secondary-projects-grid {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 15rem));
+    justify-content: center;
     gap: 0.75rem;
 }
 .secondary-project-card {
@@ -947,9 +948,6 @@ textarea {
     .features-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-    .secondary-projects-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
     .card-web {
         grid-column: span 2;
     }
@@ -1004,9 +1002,6 @@ textarea {
     .contact-grid,
     .features-grid {
         grid-template-columns: 1fr;
-    }
-    .secondary-projects-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .card-web {
         grid-column: span 1;

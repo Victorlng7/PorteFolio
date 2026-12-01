@@ -27,8 +27,10 @@ const translations = {
     "projects.portfolio": "My portfolio",
     "projects.portfolioDescription":
         "A website showcasing my projects and skills as I look for an internship or job.",
-    "projects.secondary5": "Additional project 5",
-    "projects.secondaryDescription": "Details coming soon.",
+    "projects.secondary5": "Trello with Angular / PHP",
+    "projects.secondaryDescription":
+        "A Trello-style application built with Angular and PHP.",
+    "projects.comingSoon": "[COMING SOON]",
     "projects.github": "View source on GitHub ↗",
     "projects.stack1": "Technology 1",
     "projects.stack2": "Technology 2",

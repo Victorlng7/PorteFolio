@@ -441,11 +441,12 @@ textarea {
 }
 .secondary-projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 15rem));
-    justify-content: center;
-    gap: 0.75rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 1rem;
 }
 .secondary-project-card {
+    min-height: 13.5rem;
     min-width: 0;
     padding: 1rem;
     border: 1px solid var(--line);
@@ -948,6 +949,12 @@ textarea {
     .features-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+    .secondary-projects-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .secondary-project-card:last-child {
+        grid-column: 2;
+    }
     .card-web {
         grid-column: span 2;
     }
@@ -1002,6 +1009,12 @@ textarea {
     .contact-grid,
     .features-grid {
         grid-template-columns: 1fr;
+    }
+    .secondary-projects-grid {
+        grid-template-columns: 1fr;
+    }
+    .secondary-project-card:last-child {
+        grid-column: auto;
     }
     .card-web {
         grid-column: span 1;

@@ -871,15 +871,12 @@ textarea {
     font-size: 1.1rem;
 }
 .project-main {
-    width: min(100%, 1000px);
+    width: min(100%, var(--max-width));
     margin: 0 auto;
     padding: 0 0 7rem;
 }
 .project-intro {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 3rem;
+    width: 100%;
     margin-bottom: 6rem;
 }
 .intro-text h2,
@@ -957,9 +954,6 @@ textarea {
     }
     .card-web {
         grid-column: span 2;
-    }
-    .project-intro {
-        grid-template-columns: 1fr;
     }
 }
 

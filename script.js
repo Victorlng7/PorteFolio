@@ -85,28 +85,38 @@ const translations = {
         "The game was built entirely in C, with careful memory and data-structure management. 2D matrices use precise row and column indexing to optimise memory allocation and render the game board.",
     "Intelligence Artificielle & Modes de Jeu":
         "Artificial intelligence & game modes",
-    "Conception de bots dotés de différents niveaux de difficulté, intégrants des structures de mémoire pour simuler un comportement stratégique. Implémentation de mécaniques de jeu avancées telles que des permutations de jokers et des modes de triche dynamiques.":
+    "Conception de bots dotés de différents niveaux de difficulté, intégrant des structures de mémoire pour simuler un comportement stratégique. Implémentation de mécaniques de jeu avancées telles que des permutations de jokers et des modes de triche dynamiques.":
         "Bots with different difficulty levels use memory structures to simulate strategic behaviour. Advanced game mechanics include joker swaps and dynamic cheat modes.",
     "Architecture & Modélisation": "Architecture & modelling",
     "Avant l'écriture du code, structuration rigoureuse de l'architecture logicielle et modélisation des flux de données. Ce travail de conception en amont a permis d'assurer la modularité du code et la fluidité des interactions entre les différentes composantes du programme.":
         "Before coding began, the software architecture was carefully structured and data flows were modelled. This upfront design kept the code modular and ensured smooth interactions between the program's components.",
-    "Dashboard de suivi et de visualisation de la consommation de nicotine":
+    "Tableau de bord de suivi et de visualisation de la consommation de nicotine":
         "Nicotine consumption tracking and visualisation dashboard",
     "Voir le Repository GitHub": "View GitHub repository",
     "Ce projet personnel est né de la volonté d'approfondir ma maîtrise du framework Vue.js à travers le développement d'une application complète et concrète.":
         "This personal project grew from a desire to deepen my knowledge of Vue.js by building a complete, practical application.",
-    "L'outil permet aux utilisateurs de saisir quotidiennement leurs données de consommation afin d'en assurer un suivi précis. Grâce à un système de statistiques détaillées et d'analyse des tendances, l'application accompagne activement les utilisateurs dans leur démarche de réduction ou du vapotage / tabac.":
+    "L'outil permet aux utilisateurs de saisir quotidiennement leurs données de consommation afin d'en assurer un suivi précis. Grâce à un système de statistiques détaillées et d'analyse des tendances, l'application accompagne activement les utilisateurs dans leur démarche de réduction du vapotage ou de la consommation de tabac.":
         "The tool lets users enter their daily consumption data and track it accurately. Detailed statistics and trend analysis support users as they work to reduce or quit vaping or smoking.",
     "Utilisation du système de réactivité de Vue.js (comme v-model pour les nombreuses zones de saisie) pour lier instantanément les saisies de l'utilisateur aux variables d'état du composant, offrant une interface extrêmement fluide.":
         "Vue.js reactivity, including v-model for the many input fields, instantly links user input to component state for a highly responsive interface.",
-    "API PHP Maison": "Custom PHP API",
+    "API PHP personnalisée": "Custom PHP API",
     "Afin de structurer et d'alimenter l'interface utilisateur en temps réel, j'ai conçu et développé une API PHP personnalisée. Cette architecture back-end gère l'ensemble des points de terminaison (endpoints) nécessaires au traitement des saisies quotidiennes et au calcul des statistiques de consommation. Ce développement m'a permis de mettre en place un pont performant et sécurisé entre le front-end sous Vue.js et la base de données.":
         "To structure and update the user interface in real time, I designed and built a custom PHP API. This backend handles all the endpoints needed to process daily entries and calculate consumption statistics, providing an efficient and secure link between the Vue.js frontend and the database.",
     "Une V1 encourageante !": "A promising first version!",
-    "Cette première version pose des bases solides, tant sur le plan fonctionnel que technique. Développée sur mon temps librecomme un projet d'apprentissage et d'exploration, cette V1 intègre d'ores et déjà des standards de sécurité essentiels : vérification des adresses e-mail avant la création de compte, hachage sécurisé des mots de passe, et stricte étanchéité avec l'absence de données ou de variables sensibles exposées dans le front-end.":
+    "Cette première version pose des bases solides, tant sur le plan fonctionnel que technique. Développée sur mon temps libre comme un projet d'apprentissage et d'exploration, cette V1 intègre d'ores et déjà des standards de sécurité essentiels : vérification des adresses e-mail avant la création de compte, hachage sécurisé des mots de passe, et stricte étanchéité avec l'absence de données ou de variables sensibles exposées dans le front-end.":
         "This first version establishes a solid functional and technical foundation. Built in my spare time as a learning project, it already includes essential security practices: email address verification before account creation, secure password hashing, and protection against exposing sensitive data or variables in the frontend.",
     "Projet académique - 2025": "Academic project - 2025",
-    "Creation d'un jeu memoryx dans le cadre de ma formation":
+    "Trello avec Angular / PHP": "Trello with Angular / PHP",
+    "Création d'une application de type Trello avec Angular et PHP":
+        "A Trello-style application built with Angular and PHP",
+    "Français (langue maternelle)": "French (native)",
+    "Langues": "Languages",
+    "Message envoyé avec succès !": "Message sent successfully!",
+    "Oops! Un problème est survenu.": "Oops! Something went wrong.",
+    "Erreur réseau. Vérifiez votre connexion.": "Network error. Check your connection.",
+    "Changer de thème": "Change theme",
+    "Changer de langue": "Change language",
+    "Création d'un jeu Memoryx dans le cadre de ma formation":
         "A Memoryx game created as part of my studies",
     "Outil numérique interactif pour le suivi personnalisé des habitudes de consommation.":
         "An interactive digital tool for tracking personal consumption habits.",
@@ -137,11 +147,11 @@ const translations = {
     "Mes projets": "My projects",
     "Mon CV": "My resume",
     "Projet académique - 2026": "Academic project - 2026",
-    "Projet Personnel - 2026": "Personal project - 2026",
+    "Projet personnel - 2026": "Personal project - 2026",
     "Front-end : HTML / CSS / TS": "Front-end: HTML / CSS / TS",
     "Back-end : SQL / PhP": "Back-end: SQL / PHP",
     "Fonctionnement : C++ / Python": "Implementation: C++ / Python",
-    "Maquettage : TinkerCad": "Prototyping: Tinkercad",
+    "Maquettage : Tinkercad": "Prototyping: Tinkercad",
     Formation: "Education",
     "BUT Informatique - IUT de Metz": "Computer Science degree - IUT de Metz",
     "Grand Est, France": "Grand Est, France",
@@ -151,7 +161,7 @@ const translations = {
     "En recherche de stage": "Looking for an internship",
     "HTML / CSS": "HTML / CSS",
     "JavaScript / TypeScript": "JavaScript / TypeScript",
-    "Projets académique en équipe": "Academic team projects",
+    "Projets académiques en équipe": "Academic team projects",
     Organisation: "Organisation",
     "Analyse statistique": "Statistical analysis",
     "Tests fonctionnels": "Functional testing",
@@ -169,12 +179,12 @@ const translations = {
     "Application interrogeant une API externe pour afficher les prévisions météorologiques en temps réel avec une interface dynamique.":
         "An application consuming an external API to display live weather forecasts through a dynamic interface.",
     "Table de son Arduino": "Arduino sound mixer",
-    "Creation d'un dispositif me permettant d'interragir avec le mélangeur de volume windows depuis un périférique":
-        "A device for controlling the Windows volume mixer from a physical interface.",
+    "Création d'un dispositif permettant d'interagir avec le mélangeur de volume Windows depuis un périphérique":
+        "A device for controlling the Windows volume mixer from a physical peripheral.",
     "Voir les détails →": "View details →",
     "Mon Profil": "About me",
-    "Étudiant en 2e année de BUT Informatique à l'IUT de Metz. Parcour RA (réalisation applications), de la conception, au développement et la validation. J'aime faire des applications avec des logiques claire pour avec une interface soignée":
-        "Second-year computer science student at IUT de Metz, specialising in application development. I enjoy building clear, reliable logic with polished interfaces.",
+    "Étudiant en 2e année de BUT Informatique à l'IUT de Metz. Parcours Réalisation d'applications : conception, développement et validation. J'aime créer des applications avec une logique claire et une interface soignée.":
+        "Second-year computer science student at IUT de Metz, specialising in application development. I enjoy creating applications with clear logic and a polished interface.",
     "Compétences Techniques": "Technical skills",
     "Profil Junior Fiable": "Reliable junior profile",
     "Tout ce qui figure ici est pratiqué en cours ou en projet, au niveau réel d'un étudiant de BUT.":
@@ -257,6 +267,10 @@ translatableElements.forEach((element) => {
 
 function translatePage(language) {
     document.documentElement.lang = language;
+    const logo = document.querySelector(".logo img");
+    if (logo) {
+        logo.alt = language === "en" ? "Victor Lelong logo" : "Logo Victor Lelong";
+    }
     translatableElements.forEach((element) => {
         const source = sourceContent.get(element);
         if (!source) return;
@@ -274,7 +288,20 @@ function translatePage(language) {
     });
     localStorage.setItem("portfolio-language", language);
     const button = document.querySelector("[data-language-toggle]");
-    if (button) button.textContent = language === "fr" ? "EN" : "FR";
+    if (button) {
+        button.textContent = language === "fr" ? "EN" : "FR";
+        button.setAttribute(
+            "aria-label",
+            language === "en" ? "Change language" : "Changer de langue",
+        );
+    }
+    const themeButton = document.querySelector("[data-theme-toggle]");
+    if (themeButton) {
+        themeButton.setAttribute(
+            "aria-label",
+            language === "en" ? "Change theme" : "Changer de thème",
+        );
+    }
 }
 
 function addControls() {
@@ -326,25 +353,39 @@ initRevealAnimations();
 
 const form = document.querySelector(".contact-form");
 
-form.addEventListener("submit", async function (event) {
-    event.preventDefault();
-    const data = new FormData(event.target);
+if (form) {
+    form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+        const data = new FormData(event.target);
 
-    try {
-        const response = await fetch(event.target.action, {
-            method: "POST",
-            body: data,
-            headers: { Accept: "application/json" },
-        });
+        try {
+            const response = await fetch(event.target.action, {
+                method: "POST",
+                body: data,
+                headers: { Accept: "application/json" },
+            });
 
-        if (response.ok) {
-            alert("Message envoyé avec succès !");
-            form.reset();
-        } else {
-            alert("Oops! Un problème est survenu.");
+            if (response.ok) {
+                alert(
+                    document.documentElement.lang === "en"
+                        ? translations["Message envoyé avec succès !"]
+                        : "Message envoyé avec succès !",
+                );
+                form.reset();
+            } else {
+                alert(
+                    document.documentElement.lang === "en"
+                        ? translations["Oops! Un problème est survenu."]
+                        : "Oops! Un problème est survenu.",
+                );
+            }
+        } catch (error) {
+            alert(
+                document.documentElement.lang === "en"
+                    ? translations["Erreur réseau. Vérifiez votre connexion."]
+                    : "Erreur réseau. Vérifiez votre connexion.",
+            );
+            console.log(error);
         }
-    } catch (error) {
-        alert("Erreur réseau. Vérifiez votre connexion.");
-        console.log(error);
-    }
-});
+    });
+}

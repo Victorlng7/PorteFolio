@@ -471,14 +471,24 @@ textarea {
 .secondary-project-stack {
     margin: 0.9rem 0 0.75rem;
 }
+.secondary-project-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+    margin-top: auto;
+}
 .github-project-link {
     display: inline-block;
     width: fit-content;
     margin-top: 0.45rem;
     font-size: 0.86rem;
 }
-.secondary-project-card .github-project-link {
-    margin-top: auto;
+.secondary-project-links .github-project-link {
+    margin-top: 0;
+}
+.secondary-project-links a {
+    text-decoration: none;
 }
 .projet-card,
 .stat-card,

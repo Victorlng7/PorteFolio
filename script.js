@@ -38,7 +38,7 @@ const translations = {
     "projects.stack2": "Technology 2",
     "projects.stack3": "Technology 3",
     "profile.intro":
-        "Second-year computer science student at IUT de Metz, specialising in application development. I enjoy building clear, reliable logic with polished interfaces.",
+        "Second-year computer science student at IUT de Metz, specialising in application development. I enjoy building clear, reliable logic with polished interfaces. Mobility: holder of a Category B driving licence.",
     "profile.stageLink": "Looking for an internship, let's talk",
     "profile.education": "Education",
     "profile.educationValue": "Computer Science degree - IUT de Metz",
@@ -60,6 +60,7 @@ const translations = {
     "Linux Fedora": "Fedora Linux",
     Vscode: "VS Code",
     "SCRUM / Agile": "SCRUM / Agile",
+    Documentation: "Documentation",
     "C++ notions": "C++ (basic)",
     JavaScript: "JavaScript",
     TypeScript: "TypeScript",
